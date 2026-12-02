@@ -11,6 +11,10 @@ This walkthrough ports a Felucca-family FM-1 firmware to the SMK-37. The board l
 
 Both touch the same files; file names below are SLOOP's, Felucca's are mostly the same.
 
+Apps built on [fm1-base](https://github.com/charlesvestal/fm1-base) (an `app/` with `base/` beside it, such as CHOPPAH)
+are neither: a patch series for fm1-base `c8e0599` and felucca-bsp `18eadad` that follows this kit, with a
+walkthrough, is in [anilalperoner/smk37-porting-guide](https://github.com/anilalperoner/smk37-porting-guide).
+
 **Ground rules for the port:**
 
 - Put every change behind one compile-time switch (`BOARD_SMK37`, default 0). Then the FM-1 build stays
